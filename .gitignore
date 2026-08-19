@@ -1,0 +1,16 @@
+# Gradle cache and output
+.gradle/
+build/
+gradle-bin/
+git-bin/
+*.zip
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.ipr
+*.iws
+
+# Log files
+*.log

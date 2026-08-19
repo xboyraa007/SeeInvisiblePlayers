@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "seeinvisible",
+  "version": "${version}",
+  "name": "See Invisible Players",
+  "description": "Client-side Fabric mod that reveals invisible players and mobs with translucent models and visible nametags.",
+  "authors": [
+    "xboyraa"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/seeinvisible/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.seeinvisible.SeeInvisibleMod"
+    ],
+    "client": [
+      "com.seeinvisible.client.SeeInvisibleClient"
+    ]
+  },
+  "mixins": [
+    "seeinvisible.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
